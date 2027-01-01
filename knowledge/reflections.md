@@ -53,3 +53,7 @@ Planning hour produced rules, week plan, priorities. It counted.
 > "I also want to listen to myself this year. I have this nagging need for a simple life. I see a vision of a beach house and going fishing. Cooking with a wife and children. And some friends. Maybe I don't even want to be an entrepreneur? I need financial freedom so that I don't have to worry or be stressed about it. I think there's something there actually"
 
 Life vision: simple, fishing, cooking, family, friends. Test for Shapeshift: does it move money toward afterthought and time toward that life?
+
+> "In proud of myself that I got to see grandpa on 1/1. I know he was sad that nobody called on his birthday and on Christmas and I'm happy that I was able to see him. I'm proud of myself."
+
+Showed up for Grandpa on Jan 1 despite the guilt and the 1.5-hour trip. People-first, in action.
