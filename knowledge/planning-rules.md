@@ -65,6 +65,28 @@ What missed: solo admin with vague done-bars, pre-noon blocks,
 4. One major task
 5. Everything else parked by name with a date
 
+## Practices from people who prioritize well (added 2027-01-01)
+
+- **Default no, with a queue.** New asks enter a weekly review queue,
+  not today's calendar. Yes requires naming what it displaces.
+- **Office hours for other people's urgency.** Batch client/social
+  responses into 2 windows/day; outside them, silence is the system,
+  not rudeness. (Social window Tuesdays is the prototype.)
+- **Kill list weekly.** Weekly Review ends with 3 things explicitly
+  not done next week. Prioritization is subtraction with witnesses.
+- **One capture inbox.** Brain-dump to Muse, never hold in head.
+  Scrambled eggs = uncaptured list.
+- **Buy/delegate the friction.** TaskRabbit, cleaner, producer hire:
+  money converts willpower problems into logistics problems.
+- **Precommit publicly.** Post the content date, book the class,
+  invite the person — then deadline mechanism works for Ira's goals,
+  not only clients'.
+- **Energy audit before time audit.** Track when brain works for
+  2 weeks; schedule major task there, admin in troughs.
+- **Shutdown ritual.** 10 min: tomorrow's one major task + person
+  waiting + first 2-minute start, written before bed. Morning Ira
+  executes, doesn't decide.
+
 ## Evidence anchors
 
 - Bedroom reset: 25-min timer, witnessed → done.
