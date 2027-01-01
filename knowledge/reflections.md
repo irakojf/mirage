@@ -1,5 +1,13 @@
 # Reflections — Ira, in his words
 
+## Rules for this file
+
+- Quote Ira word for word. Never paraphrase, clean up, or summarize his words inside the quote.
+- Muse's comment goes beneath each quote, one or two concise lines max.
+- Date every entry. Append new reflections under their date; never rewrite old ones.
+- Only add reflections Ira actually said in conversation. No invented quotes.
+- Read this file fresh for planning work, alongside identity.md, principles.md, planning-rules.md.
+
 ## 2027-01-01
 
 > "The problem is I have these goals but I don't actually want to do them. I don't actually when it comes down to it have the willpower or discipline or systems that enable me to actually take action on the things that I want to become and it's this I have to muster a lot of willpower energy and visualize that this is even happening before actually doing it. And my whole day slides and it's it's kind of everything becomes late and late and late and late and late and this is so frustrating to me because I'm not the person that I want to be."
