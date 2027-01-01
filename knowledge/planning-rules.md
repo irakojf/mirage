@@ -37,6 +37,12 @@ What missed: solo admin with vague done-bars, pre-noon blocks,
     tired 11am wake. Get up with her, or hard alarm ending second sleep.
 12. **Votes, not verdicts.** End of day counts identity votes cast
     (agency, relationships, physical, wealth…), not tasks failed.
+13. **External deadline / person waiting = motivation.** Ira named
+    this himself 2027-01-01: he is very motivated when people give
+    him a deadline or he has to respond to certain people. So every
+    major task gets a named person expecting it by a named time —
+    client, Jamie, Cindy, or Muse witnessed check-in. Self-imposed
+    deadlines without a person do not count as deadlines.
 
 ## Prioritization order
 
