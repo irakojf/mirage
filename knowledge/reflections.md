@@ -1,4 +1,4 @@
-# Reflections — Ira, in his words
+# Reflections.md
 
 ## Rules for this file
 
