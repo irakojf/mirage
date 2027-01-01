@@ -43,6 +43,19 @@ What missed: solo admin with vague done-bars, pre-noon blocks,
     major task gets a named person expecting it by a named time —
     client, Jamie, Cindy, or Muse witnessed check-in. Self-imposed
     deadlines without a person do not count as deadlines.
+14. **Future self is the placeholder person.** Ira's own framing
+    2027-01-01: tasks with nobody waiting get assigned to future Ira —
+    older Ira for body/health, future children for wealth/home,
+    tomorrow-morning Ira for sleep. Name him in the block title
+    ("For older Ira: sauna") so the person-waiting mechanism fires.
+15. **Client urgency does not auto-win.** Double-edged sword Ira
+    named 2027-01-01: service business means other people's demands
+    crowd out his. Incoming client asks get triaged against the
+    day's one major task and the 90% content/sales lens before
+    displacing anything. Response time is not the same as priority.
+16. **Internal deadline = 24h before external.** Ira finishes at
+    the minute it's due; so the person-waiting time Muse holds is
+    set a day early. The real deadline becomes the buffer.
 
 ## Prioritization order
 
